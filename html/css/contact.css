@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(45deg,black 40%,white);
+    height: 100vh;
+}
+
+form {
+    background:linear-gradient(45deg,white 40%,black);
+    width: 400px;
+    height: 350px;
+    border-radius: 20px;
+    margin-left: 500px;
+    margin-top: 150px;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.name {
+    margin-left: 50px;
+    margin-top: 20px;
+    padding: 10px;
+    width: 300px;
+    /* border-radius: 10px;
+    border: 2px solid black; */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.contact {
+    margin-left: 50px;
+    margin-top: 20px;
+    padding: 10px;
+    width: 300px;
+    /* border-radius: 10px;
+    border: 2px solid black; */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+button {
+    margin-left: 150px;
+    margin-top: 20px;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 100px;
+    border-radius: 10px;
+    border: 2px solid black;
+    font-weight: bold;
+    color:black;
+}
+
+input {
+    border: 2px solid grey;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 5px;
+
+}
+
+input:hover {
+    background-color:black;
+    color: white;
+
+}
+
+button:hover {
+    background-color:black;
+    color: white;
+    transform: scale(1.2);
+}
+
+
+
